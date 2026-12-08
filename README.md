@@ -54,7 +54,7 @@ Building fast, clean, and interactive web experiences with **TypeScript**, **Rea
 
 [![Dennis's GitHub Profile Details](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=dennis6999&theme=transparent)](https://github.com/dennis6999)
 
-[![GitHub Streak](https://nirzak-streak-stats.vercel.app/?user=dennis6999&theme=transparent&hide_border=true)](https://git.io/streak-stats)
+[![GitHub Streak](https://streak-stats.demolab.com/?user=dennis6999&theme=transparent&hide_border=true)](https://git.io/streak-stats)
 
 ![Profile Views](https://komarev.com/ghpvc/?username=dennis6999&color=0579C3&style=flat-square)
 
