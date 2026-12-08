@@ -1,20 +1,61 @@
-## Hi, I'm Dennis
- Computer Tech<br/>
- Front end web Developer<br/>
- UI/UX Designer<br/>
+<div align="center">
 
- 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/https://www.instagram.com/the.real.dennis_/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/dennis-ndirangu-069169294/) [![Pinterest](https://img.shields.io/badge/Pinterest-%23E60023.svg?logo=Pinterest&logoColor=white)](https://pinterest.com/https://www.pinterest.com/dennisndirangu699/) [![TikTok](https://img.shields.io/badge/TikTok-%23000000.svg?logo=TikTok&logoColor=white)](https://tiktok.com/@https://www.tiktok.com/@the.real.dennis_) 
+# Hey, I'm Dennis
 
-# 💻 Tech Stack:
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Dart](https://img.shields.io/badge/dart-%230175C2.svg?style=for-the-badge&logo=dart&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Adobe After Effects](https://img.shields.io/badge/Adobe%20After%20Effects-9999FF.svg?style=for-the-badge&logo=Adobe%20After%20Effects&logoColor=white) ![Adobe Audition](https://img.shields.io/badge/Adobe%20Audition-9999FF.svg?style=for-the-badge&logo=Adobe%20Audition&logoColor=white) ![Adobe Illustrator](https://img.shields.io/badge/adobe%20illustrator-%23FF9A00.svg?style=for-the-badge&logo=adobe%20illustrator&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white) ![Adobe Lightroom](https://img.shields.io/badge/Adobe%20Lightroom-31A8FF.svg?style=for-the-badge&logo=Adobe%20Lightroom&logoColor=white) ![Adobe Creative Cloud](https://img.shields.io/badge/Adobe%20Creative%20Cloud-DA1F26.svg?style=for-the-badge&logo=Adobe%20Creative%20Cloud&logoColor=white) ![Adobe Premiere Pro](https://img.shields.io/badge/Adobe%20Premiere%20Pro-9999FF.svg?style=for-the-badge&logo=Adobe%20Premiere%20Pro&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=dennis6999&theme=merko&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=dennis6999&theme=merko&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=dennis6999&theme=merko&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+**Front-End Web Developer · UI/UX Designer · Creative Technologist**
+
+Building fast, clean, and interactive web experiences with **TypeScript**, **React**, and **Next.js** — backed by thoughtful UI/UX and motion design.
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=About.me&logoColor=white)](https://myportfolio-dennis.netlify.app/)
+[![LinkedIn](https://custom-icon-badges.demolab.com/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dennis-ndirangu-069169294/)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:dennisndirangu699@gmail.com)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/the.real.dennis_/)
+[![TikTok](https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white)](https://www.tiktok.com/@the.real.dennis_)
+[![Pinterest](https://img.shields.io/badge/Pinterest-BD081C?style=for-the-badge&logo=pinterest&logoColor=white)](https://www.pinterest.com/dennisndirangu699/)
+
+</div>
 
 ---
-[![](https://visitcount.itsvg.in/api?id=dennis6999&icon=0&color=11)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+### What I'm Focused On
+
+- **Front-End Engineering** — Building responsive, type-safe web apps with **TypeScript**, **React**, **Next.js**, **Vite**, and **Tailwind CSS**
+- **UI/UX & Visual Design** — Crafting interfaces, design systems, and brand assets in **Figma**, **Photoshop**, and **Illustrator**
+- **Full-Stack & Deployment** — Shipping applications powered by **Node.js**, **Supabase**, **Firebase**, **Vercel**, and **Cloudflare**
+- **Motion & Media** — Producing motion graphics and video edits with **After Effects**, **Premiere Pro**, and **Audition**
+
+---
+
+### Featured Public Projects
+
+| Project | Description | Stack | Links |
+| :--- | :--- | :--- | :--- |
+| **[Chaka Stays](https://github.com/dennis6999/chaka-stays-main)** | Nature retreats & stays booking web application | `TypeScript` `React` `Vite` `Supabase` `Mapbox` | [Live](https://chaka-stays-main.vercel.app) · [Repo](https://github.com/dennis6999/chaka-stays-main) |
+| **[KWS Management System](https://github.com/dennis6999/ZMS-WEB-APP)** | Zoo management system web app for Kenya Wildlife Service | `TypeScript` `React` `Firebase` `shadcn/ui` | [Repo](https://github.com/dennis6999/ZMS-WEB-APP) |
+| **[Developer Portfolio](https://github.com/dennis6999/Portforlio)** | Personal front-end developer & UI/UX portfolio website | `HTML5` `CSS3` `JavaScript` | [Live](https://myportfolio-dennis.netlify.app/) · [Repo](https://github.com/dennis6999/Portforlio) |
+| **[SaaS Landing Page](https://github.com/dennis6999/instant-saas-landing-page)** | Responsive modern SaaS landing page template | `TypeScript` `React` `Tailwind CSS` | [Repo](https://github.com/dennis6999/instant-saas-landing-page) |
+
+---
+
+### Tech Stack
+
+| Category | Tools & Technologies |
+| :--- | :--- |
+| **Languages** | ![Languages](https://skillicons.dev/icons?i=ts,js,dart,html,css) |
+| **Frontend & Mobile** | ![Frontend](https://skillicons.dev/icons?i=react,nextjs,vite,tailwind,flutter) |
+| **Backend, Data & Cloud** | ![Backend & Cloud](https://skillicons.dev/icons?i=nodejs,supabase,firebase,mongodb,mysql,vercel,netlify,cloudflare) |
+| **Design & Motion** | ![Design & Motion](https://skillicons.dev/icons?i=figma,ps,ai,ae,pr,au) |
+
+---
+
+### GitHub Activity
+
+<div align="center">
+
+[![Dennis's GitHub Profile Details](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=dennis6999&theme=transparent)](https://github.com/dennis6999)
+
+[![GitHub Streak](https://nirzak-streak-stats.vercel.app/?user=dennis6999&theme=transparent&hide_border=true)](https://git.io/streak-stats)
+
+![Profile Views](https://komarev.com/ghpvc/?username=dennis6999&color=0579C3&style=flat-square)
+
+</div>
